@@ -1,0 +1,39 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+aiofiles
+
+# Detection Models
+megadetector                   # Microsoft MegaDetector V5/V6 (primary detector)
+ultralytics>=8.3.0             # YOLOv8x + YOLOv11 (species + fire/smoke detection)
+opencv-python-headless
+numpy
+Pillow
+torch
+torchvision
+torchaudio                     # Audio processing for BEATs model
+
+# Audio Detection (BEATs — Microsoft, 98.1% mAP)
+huggingface_hub                # Download BEATs checkpoint from HuggingFace
+
+# Fire/Smoke Model Training (optional — only needed for training)
+kagglehub                      # Dataset download from Kaggle
+ruamel.yaml                    # YAML config for training data
+
+# Database
+sqlalchemy[asyncio]
+aiosqlite
+greenlet
+
+# Alerts & Communication
+twilio
+
+# AI Chatbot
+google-generativeai
+
+# Utilities
+python-dotenv
+websockets

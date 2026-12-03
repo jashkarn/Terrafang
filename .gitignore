@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+backend/venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+
+# Uploads
+backend/uploads/
+backend/logs/
+temp/
+backend/yolov5_repo/
+
+# YOLO model weights
+*.pt
+*.bin
+**/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+._*
